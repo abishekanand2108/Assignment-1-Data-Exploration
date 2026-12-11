@@ -1,5 +1,5 @@
 # ASSISGNMENT-1
-DATA SET from DATASET SHEET
+Data Exploration
 # Excel Data Exploration & Conditional Aggregation (`SUMIF` & `COUNTIF`)
 
 ## 📌 Project Overview
